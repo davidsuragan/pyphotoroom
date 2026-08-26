@@ -31,3 +31,8 @@ remover.remove_background(
     output_image="result_no_bg.png"
 )
 ```
+
+## Author & Project
+
+- **Author:** Dauit Suragan ([@davidsuragan](https://github.com/davidsuragan))
+- **Used in:** [Ziat Express](https://ziat-express.netlify.app)
