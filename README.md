@@ -34,5 +34,5 @@ remover.remove_background(
 
 ## Author & Project
 
-- **Author:** Dauit Suragan ([@davidsuragan](https://github.com/davidsuragan))
+- **Author:** Dauit Suragan ([@davidsuragan](https://t.me/suragandavid))
 - **Used in:** [Ziat Express](https://ziat-express.netlify.app)
